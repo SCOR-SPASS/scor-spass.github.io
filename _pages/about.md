@@ -32,11 +32,11 @@ Shiye Zhao (Japan), Luisa Galgani (Italy), Karin Kvale (New Zealand)
 
 Full Members
 ======
-Giuseppe Suaria (Italy), Roswati Md Amin (Malaysia), Sara Purca (Peru), Clara Manno (UK), Martin Löder (Germany), Lixin Zhu (China-Beijing), Ryan Bos (USA)
+Giuseppe Suaria (Italy), Sara Purca (Peru), Clara Manno (UK), Martin Löder (Germany), Lixin Zhu (China-Beijing), Ryan Bos (USA), Anne Karen da Silva Justino (Brazil)
 
 Associate Members
 ======
-Seung-Kyu Kim (South Korea), Tristan Naidoo (South Africa),  Anela Choy (USA), Helge Niemann (Netherlands), Phoebe Lam (USA), Cristina Romera Castillo (Spain) 
+Anela Choy (USA), Helen Bostock (Australia), Phoebe Lam (USA), Helge Niemann (Netherlands), Seung-Kyu Kim (South Korea), Tristan Naidoo (South Africa), Cristina Romera Castillo (Spain), Norfazrin Mohd Hanfi (Malaysa), Valentina Fagiano (Spain), Oju Richard Ibor (Nigeria)
 
 
 
