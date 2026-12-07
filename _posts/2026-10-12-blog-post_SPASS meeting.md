@@ -1,11 +1,11 @@
 ---
 title: " "
-date: 2026-09-10
+date: 2026-10-12
 permalink: /posts/2024/07/Shinkai6500/
 layout: single
 author_profile: false
 ---
-**UN Ocean Decade Endorsement** <br> SPASS Decade Action entitled "No.58.10. Small Plastics in the Ocean’s Interior." was officially endorsed. SPASS project will be attached to the UN Decade Programme “No. 189. Joint Exploration of the Twilight Zone Ocean Network ([JETZON](https://jetzon.org/)).”. <br/><img src='/images/Ocean_Decade.png'>  
+**SPASS at Cadiz, Spain** <br> SPASS held its 1st in-person meeting on Oct. 12th, 2026 at Cadiz, Spain during the MICRO2026. The meetind was open to everyone in the afternoon. Colleagues discussed the inter-laboratory calibration and data sharing. <br/><img src='/images/SPASSmeeting1.png'>  <br/><img src='/images/SPASSmeeting2.png'>
 
 ## Headings are cool
 
