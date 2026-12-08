@@ -1,11 +1,11 @@
 ---
 title: " "
-date: 2026-09-10
+date: 2026-12-8
 permalink: /posts/2024/07/Shinkai6500/
 layout: single
 author_profile: false
 ---
-**UN Ocean Decade Endorsement** <br> SPASS Decade Action entitled "No.58.10. Small Plastics in the Ocean’s Interior." was officially endorsed. SPASS project will be attached to the UN Decade Programme “No. 189. Joint Exploration of the Twilight Zone Ocean Network ([JETZON](https://jetzon.org/)).”. <br/><img src='/images/Ocean_Decade.png'>  
+**Marine Litter & Plastic Pollution Meeting in Africa** <br> The Africa Marine Litter and Plastic Pollution Conference [AMLPPC 2027] (https://amlppc.org/) will be held during August 4-6 at Yaounde, Cameroon. <br/><img src='/images/africa.png'>  
 
 ## Headings are cool
 
